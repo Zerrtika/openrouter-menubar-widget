@@ -9,11 +9,21 @@ A macOS menu bar app that shows what is left of your [OpenRouter](https://openro
 
 ## Screenshots
 
-![Expanded menu with three accounts](screenshot-menu.png)
-
-![Settings with saved accounts, the add form and the footer](screenshot-settings.png)
-
-![Balance in the menu bar](screenshot-menubar.png)
+<table>
+  <tr>
+    <td align="center" valign="top" width="45%">
+      <a href="screenshots/menu.png"><img src="screenshots/menu.png" alt="Expanded menu with three accounts" width="240" /></a>
+    </td>
+    <td align="center" valign="top" width="55%">
+      <a href="screenshots/settings.png"><img src="screenshots/settings.png" alt="Settings with saved accounts, the add form and the footer" width="330" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="screenshots/menubar.png"><img src="screenshots/menubar.png" alt="Balance in the menu bar" width="300" /></a>
+    </td>
+  </tr>
+</table>
 
 ## What it does
 
