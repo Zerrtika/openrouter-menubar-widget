@@ -1,0 +1,9 @@
+# Build output
+dist/
+
+# Internal promotion material, kept out of the public repo.
+PROMOTION.md
+PROMOTION-DRAFTS.md
+
+# Local agent instructions, not published.
+AGENTS.md
